@@ -23,9 +23,8 @@ Para este portfólio, apliquei práticas de segurança recomendadas para reduzir
 - **Input Sanitization:** Validação rigorosa de esquemas com Zod, prevenindo    ataques de Cross-Site Scripting (XSS) e Injection em formulários de entrada.
 
 ## Certificações em Destaque (2025-2026)
-- [cite_start]**Formação CyberSec (150h):** Defesa, Ataque e Resposta a Incidentes. [cite: 24]
-- [cite_start]**Ethical Hacking e Segurança Ofensiva (55h):** Pentest e Movimentação Lateral. [cite: 53, 54]
-- [cite_start]**Defesa e Monitoramento (46.5h):** Hardening e SIEM (Wazuh). [cite: 85, 86]
+- **Formação CyberSec (150h):** Defesa, Ataque e Resposta a Incidentes. 
+- **Ethical Hacking e Segurança Ofensiva (55h):** Pentest e Movimentação Lateral. 
+- **Defesa e Monitoramento (46.5h):** Hardening e SIEM (Wazuh). 
 - **Bootcamp Riachuelo - Cibersegurança (40h):** Práticas defensivas corporativas.
 ---
-*Este projeto é monitorado e atualizado conforme novas vulnerabilidades e boas práticas são identificadas.*
